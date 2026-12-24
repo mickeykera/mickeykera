@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" role="img" aria-label="Michael. AAU student building web, mobile and desktop apps">
+<style>
+.m{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.cursor{animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+</style>
+<defs><clipPath id="w"><rect x="1" y="1" width="838" height="268" rx="12"/></clipPath></defs>
+<g clip-path="url(#w)"><rect width="840" height="270" fill="#f5f6fb"/><rect width="840" height="42" fill="#e6e7ee"/><rect y="41" width="840" height="1" fill="#cfd2e0"/></g>
+<rect x="1" y="1" width="838" height="268" rx="12" fill="none" stroke="#cfd2e0"/>
+<circle cx="26" cy="21" r="6" fill="#b3324f"/><circle cx="46" cy="21" r="6" fill="#965027"/><circle cx="66" cy="21" r="6" fill="#385f0d"/>
+<text class="m" x="420" y="26" font-size="14" text-anchor="middle" fill="#626a8c">mickeykera</text>
+<g class="m">
+<text x="36" y="86" font-size="20" fill="#385f0d">~ <tspan fill="#7b43ba">❯</tspan> <tspan fill="#343b58">whoami</tspan></text>
+<text x="34" y="146" font-size="52" font-weight="700" fill="#2959aa">Michael</text>
+<text x="36" y="188" font-size="22" fill="#4a5272">AAU student building web, mobile and desktop apps</text>
+<text x="36" y="236" font-size="20" fill="#385f0d">~ <tspan fill="#7b43ba">❯</tspan></text>
+</g>
+<rect class="cursor" x="86" y="219" width="11" height="22" fill="#343b58"/>
+</svg>
